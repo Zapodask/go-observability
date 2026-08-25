@@ -1,0 +1,4 @@
+.env
+service-a/service-a
+service-b/service-b
+*.out
